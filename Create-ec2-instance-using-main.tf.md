@@ -26,3 +26,5 @@ resource "aws_instance" "app_server" {
 }
 
 ```
+
+<img width="772" alt="image" src="https://github.com/yagnikpokal/terraform/assets/29862439/b3ecd5f2-4ca0-4848-83ef-fe45945ffa45">
