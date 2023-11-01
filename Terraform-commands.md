@@ -12,4 +12,14 @@ terraform validate
 terraform show
 ```
 
-
+Top most usable commands
+- init
+- fmt
+- validate
+- plan
+- apply
+- destroy
+- output
+- show
+- state
+- version
