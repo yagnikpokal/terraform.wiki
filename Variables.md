@@ -80,3 +80,11 @@ By defaut the calue is set to the false we can change that by using the below co
 terraform apply -var set_password="true"
 ```
 
+# Output variable
+- Provides the convinient way to get use full information of the infrastructure
+
+```
+output "ip" {
+  value = uploadserver.ip
+}
+```
